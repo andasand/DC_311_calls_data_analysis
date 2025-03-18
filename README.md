@@ -24,14 +24,32 @@ In 2023, approximately **16,500 calls** were logged regarding **Illegal Dumping*
 The **DC Open Data portal** ([https://opendata.dc.gov](https://opendata.dc.gov)) provides access to historical **311 service request logs**. This report analyzes the 311 call logs for **2022, 2023, and 2024**, with a particular focus on **Illegal Dumping**.
 
 ### Data Dictionary
-| Attribute Label                  | Definition                                                   | Definition Source |
-|----------------------------------|-------------------------------------------------------------|------------------|
-| OBJECTID                         | Internal feature number.                                    | Esri             |
-| SERVICECODE                      | The unique identifier for the service request.             | OUC              |
-| SERVICECODEDESCRIPTION           | The human readable name of the service request.            | OUC              |
-| SERVICETYPECODEDESCRIPTION       | A full description of the request or report submitted.     | OUC              |
-| ORGANIZATIONACRONYM              | Agency code of the service requested e.g. CFSA.            | OUC              |
-
+| Attribute Label            | Definition                                                                                                  | Definition Source   |
+|:---------------------------|:------------------------------------------------------------------------------------------------------------|:--------------------|
+| OBJECTID                   | Internal feature number.                                                                                    | Esri                |
+| SERVICECODE                | The unique identifier for the service request type.                                                         | OUC                 |
+| SERVICECODEDESCRIPTION     | The human readable name of the service request type.                                                        | OUC                 |
+| SERVICETYPECODEDESCRIPTION | A full description of the request or report submitted.                                                      | OUC                 |
+| ORGANIZATIONACRONYM        | Agency code of the service requested e.g. CFSA.                                                             | OUC                 |
+| ADDDATE                    | Date and time when the service request was made.                                                            | OUC                 |
+| RESOLUTIONDATE             | Date and time when the service request was resolved.                                                        | OUC                 |
+| SERVICEDUEDATE             | The date and time when the service request can be expected to be fulfilled.                                 | OUC                 |
+| SERVICEORDERDATE           | Date and time when the service request was made.                                                            | OUC                 |
+| INSPECTIONFLAG             | Indicates if the latest updated completed activity was an inspection.                                       | OUC                 |
+| INSPECTIONDATE             | Date of latest completed activity.                                                                          | OUC                 |
+| SERVICEORDERSTATUS         | Current status of the service request.                                                                      | OUC                 |
+| STATUS_CODE                | Current status of the service request. This field was replaced by  for requests resolved as of 6/15/19.     | OUC                 |
+| SERVICEREQUESTID           | Unique ID of the service request created.                                                                   | OUC                 |
+| PRIORITY                   | Priority of the service request.                                                                            | OUC                 |
+| STREETADDRESS              | Address of the service requested.                                                                           | DC OCTO             |
+| XCOORD                     | Master Address Repository (MAR) X Coordinates (Maryland State Plane Meters).                                | DC OCTO             |
+| YCOORD                     | Master Address Repository (MAR) Y Coordinates (Maryland State Plane Meters).                                | DC OCTO             |
+| LATITUDE                   | Master Address Repository (MAR) latitude (decimal degrees).                                                 | DC OCTO             |
+| LONGITUDE                  | Master Address Repository (MAR) longitude (decimal degrees).                                                | DC OCTO             |
+| ZIPCODE                    | United States Postal Service ZIP code.                                                                      | DC OCTO             |
+| MARADDRESSREPOSITORYID     | Master Address Repository (MAR) Geocoder Unique Address Identifier.                                         | DC OCTO             |
+| WARD                       | Washington DC electoral ward location.                                                                      | DC OCTO             |
+| DETAILS                    | Information about the action expected to fulfill the request or otherwise address the information reported. | OUC                 |
 
 ### Key Data Attributes Used in the Analysis
 - **LATITUDE & LONGITUDE**: Geolocation for mapping illegal dumping.
