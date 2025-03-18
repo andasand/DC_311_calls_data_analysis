@@ -23,7 +23,15 @@ In 2023, approximately **16,500 calls** were logged regarding **Illegal Dumping*
 
 The **DC Open Data portal** ([https://opendata.dc.gov](https://opendata.dc.gov)) provides access to historical **311 service request logs**. This report analyzes the 311 call logs for **2022, 2023, and 2024**, with a particular focus on **Illegal Dumping**.
 
-![311_calls_data_dictionary](https://github.com/user-attachments/assets/9cb1a2ca-7e31-4341-8e73-c8ed7c22f261)
+### Data Dictionary
+| Attribute Label                  | Definition                                                   | Definition Source |
+|----------------------------------|-------------------------------------------------------------|------------------|
+| OBJECTID                         | Internal feature number.                                    | Esri             |
+| SERVICECODE                      | The unique identifier for the service request.             | OUC              |
+| SERVICECODEDESCRIPTION           | The human readable name of the service request.            | OUC              |
+| SERVICETYPECODEDESCRIPTION       | A full description of the request or report submitted.     | OUC              |
+| ORGANIZATIONACRONYM              | Agency code of the service requested e.g. CFSA.            | OUC              |
+
 
 ### Key Data Attributes Used in the Analysis
 - **LATITUDE & LONGITUDE**: Geolocation for mapping illegal dumping.
