@@ -179,3 +179,7 @@ It is my hope that this study aids city officials in **proactively addressing il
 2. [Demographics of Washington, D.C.](https://en.wikipedia.org/wiki/Demographics_of_Washington,_D.C.)
 3. [DC Wards Map](https://planning.dc.gov/whatsmyward)
 
+
+## Capstone-style project documentation
+
+See the [capstone dossier](docs/capstone/README.md) for the project question, evidence, requirements, architecture diagram, ethical and sustainability considerations, illustrative code, evaluation plan and reflection. This is a documentation framework; it does not imply course approval or validated deployment.
